@@ -165,13 +165,13 @@ XGBoost                 97.6%       0.947
 
 "Quick overview of who did what.
 
-Beknur did the largest part — the full data pipeline, training all five models, writing the evaluation code, and building the Streamlit web app. Also fixed several tricky bugs like data leakage and the SVM probability issue.
+Beknur did the largest part — the full data pipeline, training all five models, and writing the evaluation code. Also fixed several tricky bugs like data leakage and the SVM probability issue.
 
-Amina helped with model selection, parameter tuning, and validating the evaluation results and visualizations.
+Amina handled the ML side — selecting the five models, tuning them, generating all the visualizations and metrics.
 
-And I worked on the report and this demo video, plus organizing the GitHub repo.
+And I built the Streamlit web application — the entire frontend: the prediction UI, word chips, model comparison chart, word clouds. Also wrote the report and README.
 
-The split was roughly 50%, 30%, 20%."
+The split was roughly 45%, 30%, 25%."
 
 ---
 

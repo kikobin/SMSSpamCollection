@@ -14,9 +14,9 @@ Project topic: Spam Message Classification
 
 | No. | Full Name | Role / Contribution |
 |---|---|---|
-| 1 | Beknur Nurmukhan | Lead Developer — data pipeline, 5 ML models, Streamlit web app (50%) |
-| 2 | Amina Temesh | ML Engineer — model tuning, evaluation, visualizations (30%) |
-| 3 | Iltifat Yerkinkyzy | Documentation — report, demo video, GitHub organization (20%) |
+| 1 | Beknur Nurmukhan | Lead Developer — data pipeline, 5 ML models, full training pipeline (45%) |
+| 2 | Amina Temesh | ML Engineer — model selection, tuning, evaluation, visualizations (30%) |
+| 3 | Iltifat Yerkinkyzy | Frontend Developer — Streamlit web app, UI/UX, report, README (25%) |
 
 ## Project Description
 
