@@ -8,3 +8,4 @@ joblib
 streamlit
 wordcloud
 xgboost
+pytest
